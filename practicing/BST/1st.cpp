@@ -40,6 +40,17 @@ struct Binary_Search_Tree{
         inorder();
     }
 
+    void input(){
+        int n;
+        cout<<"Enter total number of input: ";
+        cin>>n;
+        for(int i=0;i<n;i++){
+            int a;
+            cin>>a;
+            insert(a);
+        }
+    }
+
     private:
 
     Node* insert_logic(Node* current, int value){
@@ -107,4 +118,13 @@ struct Binary_Search_Tree{
          cout<<curr->data<<" ";
     }
 
+    
+
 };
+
+
+int main(){
+    Binary_Search_Tree b1;
+    b1.input();
+
+}
